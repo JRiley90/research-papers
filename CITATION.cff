@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these papers, please cite the individual paper."
+title: "Jake Riley — Research Papers"
+type: dataset
+authors:
+  - family-names: Riley
+    given-names: Jake
+license: CC-BY-4.0
+abstract: "Unrefereed preprints and working documents by Jake Riley, an independent researcher in the United Kingdom. Each item carries an honest status label."
